@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Ankush Kargal 👋
 
-<!--
-**AnkushKargal/AnkushKargal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- Aspiring Bioinformatics Graduate Student
+- Interested in Machine Learning, Deep Learning, Cancer Genomics and Computational Biology
 
-Here are some ideas to get you started:
+## Technical Skills
+- Python
+- R
+- TensorFlow
+- PyTorch
+- Scikit-learn
+- BioPython
+- Pandas
+- NumPy
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+- Protein-Protein Interaction Prediction
+- Cancer Genomics using Deep Learning
+- Viral Pathogen Prediction
+
+## Contact
+Email: ankushkargal2003@gmail.com
