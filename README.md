@@ -1,8 +1,7 @@
 # Hi, I'm Ankush Kargal 👋
 
 ## About Me
-- Aspiring Bioinformatics Graduate Student
-- Interested in Machine Learning, Deep Learning, Cancer Genomics, Computational Biology, and AI in Healthcare.
+- Aspiring Bioinformatics professional with interests in Genomics, Computational Biology, Machine Learning and Deep Learning.
 
 ## Technical Skills
 - Python
@@ -15,7 +14,9 @@
 - NumPy
 - Matplotlib
 - Google Colab
-- Git & Github
+- Deep Learning
+- Bioinformatics
+- Python
 
 ## Featured Projects
 
@@ -37,6 +38,20 @@ Deep learning model for predicting protein-protein interactions using LSTM.
 Prediction of virus-host protein interactions using deep learning.
 
 **Tech Stack:** Python, TensorFlow
+
+---
+
+### Multi-Omics Breast Cancer Survival Prediction using Deep Learning
+This project predicts breast cancer patient suvival using clinical , gene expression, and mutation data from the METABRIC dataset. A deep Learning model was developed to analyze multi-omics data and predict survivaloutcomes with high accuracy.
+
+**Tech Stack:** Python, Pandas, NumPy, Scikit-Learn, TensorFlow, Keras, Matpltlib 
+
+---
+
+### Cancer Genomics Classification using Deep Learning
+This project classifies cancer samples using high-dimensional gene expression data. Deep Learning techniques were applied to identify patterns in genomic features and accurately classifiy cancer types.
+
+**Tech Stack:** Python, Pandas, NumPy, Scikit-Learn, TensorFlow, Keras, Matplotlib
 
 ---
 
